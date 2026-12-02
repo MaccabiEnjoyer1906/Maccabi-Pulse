@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-02T04:36:38.026619+00:00",
+  "updated_at": "2026-12-02T22:07:16.189593+00:00",
   "stories": [
     {
+      "id": "hamrunspartansvsmaccabitelavivhighlights懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 2",
+      "title": "Hamrun Spartans vs Maccabi Tel Aviv highlights - 懂球帝",
+      "body": "Hamrun Spartans vs Maccabi Tel Aviv highlights &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ycjZzX0l4TW9WbWNjNGdSNE1rbE45UktaaTBxaS15bmM0ejlLYjNGY1dMNGxkYXVBTnNLbERuWk9FMEV0LUVPeG0yTDlBZGJ2Wkl6dnlwVTlydw?oc=5",
+      "ts": "2026-12-02T18:56:06+00:00"
+    },
+    {
+      "id": "maccabitelavivcornersandcardsstats202526懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 1",
+      "title": "Maccabi Tel Aviv corners and cards stats 2025/26 - 懂球帝",
+      "body": "Maccabi Tel Aviv corners and cards stats 2025/26 &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwXzFPYVY4azI4bEpucEhMbUMxOGhSNHlRQTU1cXI3d1FNNE5kcU5tYjBVLXVTUEExVTJ5RElwbWFfUkdfWWZpWTBzdW1vQm5mS1pXRFhEXzZaQy15czZLblp4b2tpQQ?oc=5",
+      "ts": "2026-12-01T19:11:30+00:00"
+    },
+    {
+      "id": "maccabitelavivcornersandcardsstats202021懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 1",
+      "title": "Maccabi Tel Aviv corners and cards stats 2020/21 - 懂球帝",
+      "body": "Maccabi Tel Aviv corners and cards stats 2020/21 &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRSkpmaGQ0NXU4MUxqaTc3Ym9LamRBUjgxNW9iTzYtTHpEVF9JODNrR3hkMURKcktPbjNKZ05iY05ac1VITm1hVW82SlNYdGlwVVdydzRVTU9WZFM4MFdDaUJlRlZTQQ?oc=5",
+      "ts": "2026-12-01T18:56:07+00:00"
+    },
+    {
       "id": "maccabitelavivcornersandcardsstats202425懂球帝",
-      "kind": "news",
+      "kind": "match",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -336,6 +378,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDVLblE1R1Z3YjVXYTBfWHlTSmlPT0ZhUnRnYkZ0NGVsZE1iT3pvUk4zSWhucTBMNTg3SFowNXNVQjV2eHJJdlNuZjBCZ3FoWlF6dmRTM3JaTU9EWFBqVkdsR2hyUF9TZ0ZueHc3bjJ1a0ZJdUtlbnh1bnpzSFY1NF9XSUliRzZMVUdvNGtfcVdKZDhXeUxoVkdKUUpUNThsd18zeNIBqgFBVV95cUxQcURUdUZDVy1oQmgyX0pOZmpvQ0pSeEZQR3d3VlJDN3VOb3dhbWY0SFhDUUtlbGpPaXdRSTBaaEd4c0NvMFUwb25xNkszWnRyd281OUVSaS1OVFB0RFBMVDJCbjZwR1B4QnJDR3Z3bW9GUzRtZVlBMUJwaVhfVl9qQmhFZWQ0cmxyU09XWURkcTNoU09Qcjdtb3lGb1R4dkJfSkVWaWc3Mm5XZw?oc=5",
       "ts": "2026-10-31T09:58:00+00:00"
+    },
+    {
+      "id": "maccabitelavivvshapoellezionscoresschedulesofascore",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Sofascore",
+      "translated": false,
+      "time": "Oct 30",
+      "title": "Maccabi Tel Aviv vs Hapoel Le Zion scores & schedule - Sofascore",
+      "body": "Maccabi Tel Aviv vs Hapoel Le Zion scores & schedule &nbsp;&nbsp; Sofascore",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekowcnhtaUdtaTZuOEtjMW95WFFEYTFaX2dZWG9xZWRPcE56Zkt4YlZkeUFOcFE2UUgyNm9yc2hpNllZOEZOMndWcy01WUh4LTBzSkktWjZ3Y1p6Wmg0NnNsWFNtczlUVEEtbUZaRFZjQUVfb1ZmcWtCdDMwV0tpM25sMFFJUGRlT3UzQTdvakI?oc=5",
+      "ts": "2026-10-30T07:00:00+00:00"
     },
     {
       "id": "maccabitelavivvsparispredictionbettingtipsodds29oct2026sportsgambler",
