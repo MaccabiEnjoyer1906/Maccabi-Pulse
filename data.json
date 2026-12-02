@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-02T00:27:01.830240+00:00",
+  "updated_at": "2026-12-02T04:36:38.026619+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivcornersandcardsstats202425懂球帝",
+      "kind": "news",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 1",
+      "title": "Maccabi Tel Aviv corners and cards stats 2024/25 - 懂球帝",
+      "body": "Maccabi Tel Aviv corners and cards stats 2024/25 &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tbHdLVHRUY2NsYlc2ZzQtTDduUG80dGdCdUlxZzJlWkpFYVFmOEM2V3Bod2o5Z3lGOE9Cb1VtQ0xTWjlPMHU2THpwV0RrNUdnWFZRd3F4ZWRwczlQYUlmR0szd24wZw?oc=5",
+      "ts": "2026-12-01T17:46:40+00:00"
+    },
     {
       "id": "hapoelkiryatshmonavsmaccabitelavivoddslines懂球帝",
       "kind": "match",
