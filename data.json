@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:55:11.749827+00:00",
+  "updated_at": "2026-12-04T22:34:27.758284+00:00",
   "stories": [
     {
       "id": "maccabitelavivvsironitiberiasoddslines懂球帝",
@@ -31,7 +31,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats201718懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -268,6 +268,20 @@
       "ts": "2026-12-02T22:10:55+00:00"
     },
     {
+      "id": "highlightsmaccabitelavivvsvillarrealmaccabitelaviv00villarrealgoalsandkeymomentsallfootball懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 2",
+      "title": "Highlights Maccabi Tel Aviv vs Villarreal: Maccabi Tel Aviv 0-0 Villarreal, goals and key moments | All Football - 懂球帝",
+      "body": "Highlights Maccabi Tel Aviv vs Villarreal: Maccabi Tel Aviv 0-0 Villarreal, goals and key moments | All Football &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nVHJQelJyTThSeHNhVnZVUTM0RjZMMGNZYXc3b3NBSUpoaV84bm9KQ1JRb2E5X2M3eEVjbFZ4TklHd1k2OTBvVGhxU1lWY2dEdE1RM0VYbE50QQ?oc=5",
+      "ts": "2026-12-02T20:22:29+00:00"
+    },
+    {
       "id": "hamrunspartansvsmaccabitelavivhighlights懂球帝",
       "kind": "match",
       "level": "early",
@@ -280,6 +294,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ycjZzX0l4TW9WbWNjNGdSNE1rbE45UktaaTBxaS15bmM0ejlLYjNGY1dMNGxkYXVBTnNLbERuWk9FMEV0LUVPeG0yTDlBZGJ2Wkl6dnlwVTlydw?oc=5",
       "ts": "2026-12-02T18:56:06+00:00"
+    },
+    {
+      "id": "skslaviaprahavsmaccabitelavivhighlights懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 2",
+      "title": "SK Slavia Praha vs Maccabi Tel Aviv highlights - 懂球帝",
+      "body": "SK Slavia Praha vs Maccabi Tel Aviv highlights &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UUmZoTEdfTTlja3BYaUo4OWxNWkc4dTRyMUtfWElqSHMzS2pPTHhHWUEzX3FwamZ2dkxVOHN0VEdkcWxyZk42RGtCNEk5cUdfbVViSmZubDBjZw?oc=5",
+      "ts": "2026-12-02T15:26:26+00:00"
     },
     {
       "id": "maccabitelavivvsbasel33lineupsreportuefachampionsleague懂球帝",
@@ -311,7 +339,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats202526懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -672,34 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdUNvRlBmUXhsQklVNXBQdGY0cW1WalFPMENvbTQyZTRLR0lVbXBWUks0dmZkdFZFX1RHRTBfWmp6YTA0N19Pd3UyT3V5R2x4NThOa1B4czNUUlg2UnFaN3RSZHFaa1g5U3psVUxvM09aM2tIemxLU0Rsd2Z1QWpIM1lRZndxazFjRDU5MDZqRlA4YmZoUkl3?oc=5",
       "ts": "2026-11-02T18:58:45+00:00"
-    },
-    {
-      "id": "jamestavernierseesrangerscursestrikeatmaccabitelavivashenearstheendofhiscareerdailyrecord",
-      "kind": "news",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Daily Record",
-      "translated": false,
-      "time": "Oct 31",
-      "title": "James Tavernier sees Rangers curse strike at Maccabi Tel Aviv as he 'nears the end of his career' - Daily Record",
-      "body": "James Tavernier sees Rangers curse strike at Maccabi Tel Aviv as he 'nears the end of his career' &nbsp;&nbsp; Daily Record",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDVLblE1R1Z3YjVXYTBfWHlTSmlPT0ZhUnRnYkZ0NGVsZE1iT3pvUk4zSWhucTBMNTg3SFowNXNVQjV2eHJJdlNuZjBCZ3FoWlF6dmRTM3JaTU9EWFBqVkdsR2hyUF9TZ0ZueHc3bjJ1a0ZJdUtlbnh1bnpzSFY1NF9XSUliRzZMVUdvNGtfcVdKZDhXeUxoVkdKUUpUNThsd18zeNIBqgFBVV95cUxQcURUdUZDVy1oQmgyX0pOZmpvQ0pSeEZQR3d3VlJDN3VOb3dhbWY0SFhDUUtlbGpPaXdRSTBaaEd4c0NvMFUwb25xNkszWnRyd281OUVSaS1OVFB0RFBMVDJCbjZwR1B4QnJDR3Z3bW9GUzRtZVlBMUJwaVhfVl9qQmhFZWQ0cmxyU09XWURkcTNoU09Qcjdtb3lGb1R4dkJfSkVWaWc3Mm5XZw?oc=5",
-      "ts": "2026-10-31T09:58:00+00:00"
-    },
-    {
-      "id": "maccabitelavivvshapoellezionscoresschedulesofascore",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Sofascore",
-      "translated": false,
-      "time": "Oct 30",
-      "title": "Maccabi Tel Aviv vs Hapoel Le Zion scores & schedule - Sofascore",
-      "body": "Maccabi Tel Aviv vs Hapoel Le Zion scores & schedule &nbsp;&nbsp; Sofascore",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekowcnhtaUdtaTZuOEtjMW95WFFEYTFaX2dZWG9xZWRPcE56Zkt4YlZkeUFOcFE2UUgyNm9yc2hpNllZOEZOMndWcy01WUh4LTBzSkktWjZ3Y1p6Wmg0NnNsWFNtczlUVEEtbUZaRFZjQUVfb1ZmcWtCdDMwV0tpM25sMFFJUGRlT3UzQTdvakI?oc=5",
-      "ts": "2026-10-30T07:00:00+00:00"
     }
   ]
 }
