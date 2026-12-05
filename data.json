@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-04T22:34:27.758284+00:00",
+  "updated_at": "2026-12-05T02:41:27.412552+00:00",
   "stories": [
+    {
+      "id": "beitarjerusalemvsmaccabitelaviv00lineupsstatsreportisraelipremierleague懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 4",
+      "title": "Beitar Jerusalem vs Maccabi Tel Aviv 0-0: Line-ups, Stats & Report | Israeli Premier League - 懂球帝",
+      "body": "Beitar Jerusalem vs Maccabi Tel Aviv 0-0: Line-ups, Stats & Report | Israeli Premier League &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iemhONzhWMGpFaU5hVEdiNzJXSk9zdFVUa29HcEhiaS16NGd6eS1SVDI3WFZremNRVGZURE1jSmItWmQwcWdhUk9KcG1HaGNIXzVnOHk4NGFpQQ?oc=5",
+      "ts": "2026-12-04T03:57:47+00:00"
+    },
     {
       "id": "maccabitelavivvsironitiberiasoddslines懂球帝",
       "kind": "match",
@@ -31,7 +45,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats201718懂球帝",
-      "kind": "europe",
+      "kind": "match",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -42,6 +56,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PeF9BUTZqUl8yaEF0Slk3NG5vdTh2V2twWU5LV3hDWnlDNHB0VUJiY2p2UVVvMnlwWWNESWZvTEdTc1hqSFRvY3RoanhBQTdScF94ZFNmWE1fc3ZpeGpSRXZQRWY?oc=5",
       "ts": "2026-12-03T14:35:28+00:00"
+    },
+    {
+      "id": "maccabitelavivvsironitiberiasasianhandicapoddsprediction25line懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 3",
+      "title": "Maccabi Tel Aviv vs Ironi Tiberias Asian Handicap & Odds Prediction: -2.5 Line - 懂球帝",
+      "body": "Maccabi Tel Aviv vs Ironi Tiberias Asian Handicap & Odds Prediction: -2.5 Line &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FSzBNQkJZV25zRGVPVGpCWmVmX3IyVVIzQXItdFZZTTNUWFl1dTM0M3I2bnlYM0Q0NnBNMHpHajR4VEwwTHNiZEw4N0NIUkU?oc=5",
+      "ts": "2026-12-03T11:51:00+00:00"
     },
     {
       "id": "tabelamaccabitelavivironitiberiasligathaal2026israelforzafootball",
@@ -143,7 +171,7 @@
     },
     {
       "id": "maccabitelavivgoalsstats202223israelipremierleagueover25bttsandcleansheetsallfootball懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -339,7 +367,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats202526懂球帝",
-      "kind": "europe",
+      "kind": "match",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -381,7 +409,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats202425懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -672,34 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hUFB1WmpabjE0cS10U1ZLQTF1VHo3SVBiQ3A1MEJNV0J2Umdhek81VDc4ZDBQQThYR2s3cU43MDVNNExKSjY2dnVDVDRrb1Nh?oc=5",
       "ts": "2026-11-04T07:15:34+00:00"
-    },
-    {
-      "id": "hapoeltelavivsocceredgesmaccabihaifaasbeershebaralliesmaccabitelavivcruisesthejerusalempost",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "The Jerusalem Post",
-      "translated": false,
-      "time": "Nov 3",
-      "title": "Hapoel Tel Aviv soccer edges Maccabi Haifa as Beersheba rallies, Maccabi Tel Aviv cruises - The Jerusalem Post",
-      "body": "Hapoel Tel Aviv soccer edges Maccabi Haifa as Beersheba rallies, Maccabi Tel Aviv cruises &nbsp;&nbsp; The Jerusalem Post",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jMEJBQmdEVE1mdE81SXV1bmVpYlNrSTctRXhxeGkzM1VnRUxfLWNLc2hvcUN1UUt5Z3dQR2VBTV9SbUxJUkNBYV9xZ21YLWtjYVl4SUg2clNBUWNReUZZa1Z0ZFVXZw?oc=5",
-      "ts": "2026-11-03T12:56:31+00:00"
-    },
-    {
-      "id": "watchhapoelramatganvsmaccabitelavivlivestreampredictionstips2novfootballpredictionsnet",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "FootballPredictions.NET",
-      "translated": false,
-      "time": "Nov 2",
-      "title": "▶️ Watch Hapoel Ramat Gan vs Maccabi Tel Aviv Live Stream | Predictions & Tips - 2 Nov - FootballPredictions.NET",
-      "body": "▶️ Watch Hapoel Ramat Gan vs Maccabi Tel Aviv Live Stream | Predictions & Tips - 2 Nov &nbsp;&nbsp; FootballPredictions.NET",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdUNvRlBmUXhsQklVNXBQdGY0cW1WalFPMENvbTQyZTRLR0lVbXBWUks0dmZkdFZFX1RHRTBfWmp6YTA0N19Pd3UyT3V5R2x4NThOa1B4czNUUlg2UnFaN3RSZHFaa1g5U3psVUxvM09aM2tIemxLU0Rsd2Z1QWpIM1lRZndxazFjRDU5MDZqRlA4YmZoUkl3?oc=5",
-      "ts": "2026-11-02T18:58:45+00:00"
     }
   ]
 }
