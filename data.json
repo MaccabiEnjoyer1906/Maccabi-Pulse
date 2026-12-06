@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T01:16:26.727284+00:00",
+  "updated_at": "2026-12-06T03:59:52.774845+00:00",
   "stories": [
     {
       "id": "maccabitelavivcornersandcardsstats202324懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -45,7 +45,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats202122懂球帝",
-      "kind": "news",
+      "kind": "match",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
