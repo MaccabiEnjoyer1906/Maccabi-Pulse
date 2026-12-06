@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:30:05.261788+00:00",
+  "updated_at": "2026-12-06T13:38:42.851671+00:00",
   "stories": [
     {
       "id": "maccabitelavivhapoeljerusalemlivestreamlineupsprematchbreakdownstats懂球帝",
@@ -17,7 +17,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats202324懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -283,7 +283,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats201516懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -395,7 +395,7 @@
     },
     {
       "id": "maccabitelavivgoalsstats202324israelipremierleagueover25bttsandcleansheetsallfootball懂球帝",
-      "kind": "match",
+      "kind": "europe",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
