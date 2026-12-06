@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-06T03:59:52.774845+00:00",
+  "updated_at": "2026-12-06T09:30:05.261788+00:00",
   "stories": [
     {
+      "id": "maccabitelavivhapoeljerusalemlivestreamlineupsprematchbreakdownstats懂球帝",
+      "kind": "squad",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 5",
+      "title": "Maccabi Tel Aviv – Hapoel Jerusalem: live · stream · lineups, pre-match breakdown & stats - 懂球帝",
+      "body": "Maccabi Tel Aviv – Hapoel Jerusalem: live · stream · lineups, pre-match breakdown & stats &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLNkIwSkFGamMxdzhWcHdyZ2pKTFZmWm45eThZSFRHNFRYc0JOUng2c2RrU0pGQmFYNWVPTU52ejZ3QTAzZkQ2Q3NocXg1c1JzaVI5R2Zn?oc=5",
+      "ts": "2026-12-05T17:45:23+00:00"
+    },
+    {
       "id": "maccabitelavivcornersandcardsstats202324懂球帝",
-      "kind": "europe",
+      "kind": "match",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUlsT2FLT1MwaTF4OWNlbmEwUmx1Y3BNRGppdW0xQkNjbjYzejl2U01wdWppa2lrQklFX0laR0I1MGNCS0VCbTdrMWc4dTczZWpkekw5MExDUFZRb1dTMXhTWmVOVHlNbFZuQTBuN2xrSDkxZTVNQmRuUF9Ycy1GbGdQbw?oc=5",
       "ts": "2026-11-19T08:00:00+00:00"
-    },
-    {
-      "id": "maccabitelavivvsbczalgiriskaunasmatchplayerstatsandstandings15december2026dailysports",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Dailysports",
-      "translated": false,
-      "time": "Nov 17",
-      "title": "Maccabi Tel-Aviv vs BC Zalgiris Kaunas - Match player Stats and Standings (15 December 2026) - Dailysports",
-      "body": "Maccabi Tel-Aviv vs BC Zalgiris Kaunas - Match player Stats and Standings (15 December 2026) &nbsp;&nbsp; Dailysports",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWThpczFWTGlXcEhpRVhja015TW5tckhtQVFEY25mcFhtUUN5OVp1OFotbk5kbVJMVUxDTHBlb2lMQjFRbnNUS3IxU0lNSWtkSjVpUVlReEowV3puNHRyS2FsZjRBUXc2dnV6WW00VE5xQWVYbEFVZlNLeGoxRXhqZGdmSVJGSnlz?oc=5",
-      "ts": "2026-11-17T10:32:51+00:00"
     }
   ]
 }
