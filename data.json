@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:38:42.851671+00:00",
+  "updated_at": "2026-12-06T18:18:20.284629+00:00",
   "stories": [
     {
       "id": "maccabitelavivhapoeljerusalemlivestreamlineupsprematchbreakdownstats懂球帝",
@@ -590,6 +590,20 @@
       "ts": "2026-12-01T10:27:10+00:00"
     },
     {
+      "id": "kiryatshmonamaccabitelaviv13flashscorecom",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Flashscore.com",
+      "translated": false,
+      "time": "Dec 1",
+      "title": "Kiryat Shmona - Maccabi Tel Aviv 1-3 - Flashscore.com",
+      "body": "Kiryat Shmona - Maccabi Tel Aviv 1-3 &nbsp;&nbsp; Flashscore.com",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYl9raDAtZkljUTZQMUpPX0JOZ1Y3Y0R3aGluTkZWNkQyS3FwSVB3TGpKSDNyejhUZW56ZEFteVdkVHZkejFDeENWekVQQXVucHQ3S0xnXzc2Y3M2Z1pjaUZleDduRExRUG5xcVpPTWZUV0hpa1ZSRkQxbmM1aEhGY3RWZ21GU0Flal9Sag?oc=5",
+      "ts": "2026-12-01T08:00:00+00:00"
+    },
+    {
       "id": "maccabitelavivfcvsmaccabikabiliojaffalivescoreresultstatsfootballcom",
       "kind": "match",
       "level": "early",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekJIYnl0S3FPbTlvWnhXQUoxSXF1VzZ3NnpObHQwRV9yNEU5eUFRX19HV1pFMjZmaEVhT0RrbjlwSDI3SFVWUVBzYWV3N1NTOXNtNTNvQnY1Q25fVTM3ZGxncVVMTFp5aTFxcG42dHBkaVU2bUktdGx6RzFVdnI5czRORFViWnJKTVhF?oc=5",
       "ts": "2026-11-19T20:39:07+00:00"
-    },
-    {
-      "id": "maccabitelavivvsdubaiscorespredictionssofascore",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Sofascore",
-      "translated": false,
-      "time": "Nov 19",
-      "title": "Maccabi Tel-Aviv vs Dubai scores & predictions - Sofascore",
-      "body": "Maccabi Tel-Aviv vs Dubai scores & predictions &nbsp;&nbsp; Sofascore",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUlsT2FLT1MwaTF4OWNlbmEwUmx1Y3BNRGppdW0xQkNjbjYzejl2U01wdWppa2lrQklFX0laR0I1MGNCS0VCbTdrMWc4dTczZWpkekw5MExDUFZRb1dTMXhTWmVOVHlNbFZuQTBuN2xrSDkxZTVNQmRuUF9Ycy1GbGdQbw?oc=5",
-      "ts": "2026-11-19T08:00:00+00:00"
     }
   ]
 }
