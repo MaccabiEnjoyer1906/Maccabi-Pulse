@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-07T03:34:05.719312+00:00",
+  "updated_at": "2026-12-07T09:01:52.703428+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivgoalsstats201819uefaeuropaleagueover25bttsandcleansheetsallfootball懂球帝",
+      "kind": "europe",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 7",
+      "title": "Maccabi Tel Aviv Goals Stats 2018/19 (UEFA Europa League): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝",
+      "body": "Maccabi Tel Aviv Goals Stats 2018/19 (UEFA Europa League): Over 2.5, BTTS and Clean Sheets | All Football &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pNUlsYjFBZzZCRG9SY3p6WENCanBGZ1BMeVROTnA5SWdGckF6a1ZqRHo2TFZoZHVlUHpmeGdJX2Q3QnJ5WU9OdF9KOHVRUU5GdmZjUEh6ekM4ek1lN2pYMU56aw?oc=5",
+      "ts": "2026-12-07T01:33:04+00:00"
+    },
+    {
+      "id": "maccabitelavivgoalsstats201516uefachampionsleagueover25bttsandcleansheetsallfootball懂球帝",
+      "kind": "europe",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 6",
+      "title": "Maccabi Tel Aviv Goals Stats 2015/16 (UEFA Champions League): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝",
+      "body": "Maccabi Tel Aviv Goals Stats 2015/16 (UEFA Champions League): Over 2.5, BTTS and Clean Sheets | All Football &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnOXhtLUhtdVJnM0l0aGNSZW94UHFuREpITXMzRlJZcDBabnNxNXE2amJ6TzMtYkY4TE1tdUtKWmxfUHNjMGVReEhHZkNlS0cxZEVxOE9DeGpocDAzTEZmSTJR?oc=5",
+      "ts": "2026-12-06T21:50:25+00:00"
+    },
     {
       "id": "maccabitelavivgoalsstats201112uefaeuropaleagueover25bttsandcleansheetsallfootball懂球帝",
       "kind": "europe",
@@ -672,34 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGw0UzVTMXdvamQ1bHZoazc0dmpObmttRmYwc25RYVJ0QVUyUGlWVWVVc2NTd3F4cUpBYzJqSV9hVmNtdTU5Q0JYOFp2SnNJajhPZkh4UHVvRFN0TlVEel9hMXcxaUVOaFo2S2NENjF4RGo3d2tCOE5UaUQ4QXB3cE9vRmJIeWNtUEdPaGRB?oc=5",
       "ts": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "id": "liamyafe20262027maccabitelavivplayerprofilestatsplaymakerstatscom",
-      "kind": "europe",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "playmakerstats.com",
-      "translated": false,
-      "time": "Nov 26",
-      "title": "Liam Yafe :: 2026/2027 - Maccabi Tel Aviv - Player Profile & Stats - playmakerstats.com",
-      "body": "Liam Yafe :: 2026/2027 - Maccabi Tel Aviv - Player Profile & Stats &nbsp;&nbsp; playmakerstats.com",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yblEtMHdqMTRrbzVnSXJIWm1WdVJTSzFfbHZ0Q0hKaV9PbGU5T0hLeXo0alBFN3ZKajJ4VzJyQjR5SzhzTWxoUEd0NXJqbERMYTg2QV9iUFdKVkFZSUZ3UjRmU0RGdw?oc=5",
-      "ts": "2026-11-26T06:00:40+00:00"
-    },
-    {
-      "id": "fcbayerngegenmaccabitelavivgamereportfcbayern",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "FC Bayern",
-      "translated": false,
-      "time": "Nov 24",
-      "title": "FC Bayern gegen Maccabi Tel Aviv: Game Report - FC Bayern",
-      "body": "FC Bayern gegen Maccabi Tel Aviv: Game Report &nbsp;&nbsp; FC Bayern",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdE5lVjFrazd2SE13NkhyYjBLSDFYS3hMN3JUMXNaOWYySjA2ejRGaFR1R2lQRExOS1ljVElma1B4QmY0YkhIUE1HbnlUZFBIU1dRdmtHWkgyd2ZJR1hKWWhHdER6em0zWmtXUm80N2VqTXVRd0lnLUJaQ2hPR3FqSlJaSUo0em5OQzR5eWZ6Z3ZkUFhrVUVlYlFIRVNvdXR3X1VoeFREQlpqcFY5bXh6dQ?oc=5",
-      "ts": "2026-11-24T21:45:00+00:00"
     }
   ]
 }
