@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:55:32.722751+00:00",
+  "updated_at": "2026-12-09T02:42:23.674698+00:00",
   "stories": [
     {
       "id": "maccabihaifavsmaccabitelavivlivestreamkickoffscore懂球帝",
@@ -224,6 +224,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX3FVek9uVmJYUmxTZ2xQUzNkNFl3cTB5YnVrbWZWMHh4d0pFMmpoTS05ZExBMDZ5TEhXSHpCbVJ6U09NRmJQSUd4di0zN2NVS3RnVHdYY01tUQ?oc=5",
       "ts": "2026-12-05T10:29:09+00:00"
+    },
+    {
+      "id": "maccabitelavivironitiberias20flashscorecoza",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Flashscore.co.za",
+      "translated": false,
+      "time": "Dec 5",
+      "title": "Maccabi Tel Aviv - Ironi Tiberias 2-0 - Flashscore.co.za",
+      "body": "Maccabi Tel Aviv - Ironi Tiberias 2-0 &nbsp;&nbsp; Flashscore.co.za",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUi1ZRDRQWmRZb1A4OFBfZHdrandoelZwbnZqY3pudVVoRmYyOTVBWU1sMUdodlJTVFo5UTRLQ2gtWHBoYUhMdmpHTTNldWJ4UEFRYUwzNWl0ME1LTl9Na0Qxc2ZGa2lnSU9rd1F0bWg4UkJBWTgzYjlRZk9PbHZ3bW14N2wyRnlUelBxU2YzWFlNMTh6bkRV?oc=5",
+      "ts": "2026-12-05T08:00:00+00:00"
     },
     {
       "id": "maccabitelavivvskhazarlankaranhighlights懂球帝",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVGxQWnVWOGVGUnZLenpjc3ZrYzVDVGxBaVlIVHpvU2tNZTdqd01aSXhSSTNiYUhaTElGazRKcTZGYkJNT1dQcGdreUM5ZV9jTVE?oc=5",
       "ts": "2026-12-01T10:27:10+00:00"
-    },
-    {
-      "id": "kiryatshmonamaccabitelaviv13flashscorecom",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Flashscore.com",
-      "translated": false,
-      "time": "Dec 1",
-      "title": "Kiryat Shmona - Maccabi Tel Aviv 1-3 - Flashscore.com",
-      "body": "Kiryat Shmona - Maccabi Tel Aviv 1-3 &nbsp;&nbsp; Flashscore.com",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYl9raDAtZkljUTZQMUpPX0JOZ1Y3Y0R3aGluTkZWNkQyS3FwSVB3TGpKSDNyejhUZW56ZEFteVdkVHZkejFDeENWekVQQXVucHQ3S0xnXzc2Y3M2Z1pjaUZleDduRExRUG5xcVpPTWZUV0hpa1ZSRkQxbmM1aEhGY3RWZ21GU0Flal9Sag?oc=5",
-      "ts": "2026-12-01T08:00:00+00:00"
     }
   ]
 }
