@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:46:14.942881+00:00",
+  "updated_at": "2026-12-10T06:55:00.343854+00:00",
   "stories": [
     {
       "id": "maccabihaifavsmaccabitelavivlivestreamkickoffscore懂球帝",
@@ -224,6 +224,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX3FVek9uVmJYUmxTZ2xQUzNkNFl3cTB5YnVrbWZWMHh4d0pFMmpoTS05ZExBMDZ5TEhXSHpCbVJ6U09NRmJQSUd4di0zN2NVS3RnVHdYY01tUQ?oc=5",
       "ts": "2026-12-05T10:29:09+00:00"
+    },
+    {
+      "id": "maccabitelavivironitiberias20flashscorecom",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Flashscore.com",
+      "translated": false,
+      "time": "Dec 5",
+      "title": "Maccabi Tel Aviv - Ironi Tiberias 2-0 - Flashscore.com",
+      "body": "Maccabi Tel Aviv - Ironi Tiberias 2-0 &nbsp;&nbsp; Flashscore.com",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGlUR3pUNC1rZmRxUUFuekJCRS1UUUFGMFpfV1dHdjFCVUNTRmdDM0IwcC1TN1YwYkdoel9VOFdaU3FZVS1xZFVWblpmVGtvdnpuTzlyWnVXQWQzbEtSeFVjdmlCUTFyZTRFT0NHa0JNWVJGSEVCXzF4RmRULS1tUmV4WERFY0lVSUlQRzFnWmloMWZORF9v?oc=5",
+      "ts": "2026-12-05T08:00:00+00:00"
     },
     {
       "id": "maccabitelavivironitiberias20flashscorecoza",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tbHdLVHRUY2NsYlc2ZzQtTDduUG80dGdCdUlxZzJlWkpFYVFmOEM2V3Bod2o5Z3lGOE9Cb1VtQ0xTWjlPMHU2THpwV0RrNUdnWFZRd3F4ZWRwczlQYUlmR0szd24wZw?oc=5",
       "ts": "2026-12-01T17:46:40+00:00"
-    },
-    {
-      "id": "hapoelkiryatshmonavsmaccabitelavivoddslines懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 1",
-      "title": "Hapoel Kiryat Shmona vs Maccabi Tel Aviv odds & lines - 懂球帝",
-      "body": "Hapoel Kiryat Shmona vs Maccabi Tel Aviv odds & lines &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVGxQWnVWOGVGUnZLenpjc3ZrYzVDVGxBaVlIVHpvU2tNZTdqd01aSXhSSTNiYUhaTElGazRKcTZGYkJNT1dQcGdreUM5ZV9jTVE?oc=5",
-      "ts": "2026-12-01T10:27:10+00:00"
     }
   ]
 }
