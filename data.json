@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-10T10:00:12.564312+00:00",
+  "updated_at": "2026-12-11T00:18:08.004878+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivvshapoeljerusalemasianhandicapoddsprediction2line懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 10",
+      "title": "Maccabi Tel Aviv vs Hapoel Jerusalem Asian Handicap & Odds Prediction: -2 Line - 懂球帝",
+      "body": "Maccabi Tel Aviv vs Hapoel Jerusalem Asian Handicap & Odds Prediction: -2 Line &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mN3R5MkY4eGxHVFlyd2FodzZ3anFlQUYyYW03Q0JPUXFQUk1jNGVGNDFjUzdzZGxiWUd0dmI2NEdsSlhudXVHSkhpdHkwVEE?oc=5",
+      "ts": "2026-12-10T15:49:00+00:00"
+    },
     {
       "id": "maccabihaifavsmaccabitelavivlivestreamkickoffscore懂球帝",
       "kind": "match",
@@ -101,7 +115,7 @@
     },
     {
       "id": "maccabitelavivcornersandcardsstats202324懂球帝",
-      "kind": "europe",
+      "kind": "match",
       "level": "early",
       "label": "Early rumor",
       "source": "懂球帝",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FOGFYUXoxNmItYUdlUUNvdE5Ud1V4NjM3RkRrUUVHZTdJTThLWmU4SE1OOEg1dU90cjlGMldDZHFiQjZ4ejNiSWhUSHBTSjdGV2dn?oc=5",
       "ts": "2026-12-01T18:00:00+00:00"
-    },
-    {
-      "id": "maccabitelavivcornersandcardsstats202425懂球帝",
-      "kind": "europe",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 1",
-      "title": "Maccabi Tel Aviv corners and cards stats 2024/25 - 懂球帝",
-      "body": "Maccabi Tel Aviv corners and cards stats 2024/25 &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tbHdLVHRUY2NsYlc2ZzQtTDduUG80dGdCdUlxZzJlWkpFYVFmOEM2V3Bod2o5Z3lGOE9Cb1VtQ0xTWjlPMHU2THpwV0RrNUdnWFZRd3F4ZWRwczlQYUlmR0szd24wZw?oc=5",
-      "ts": "2026-12-01T17:46:40+00:00"
     }
   ]
 }
