@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-13T03:20:25.395149+00:00",
+  "updated_at": "2026-12-13T14:33:00.835509+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivhapoeljerusalemfinal00scorestatslineupsisraelipremierleague懂球帝",
+      "kind": "squad",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 12",
+      "title": "Maccabi Tel Aviv – Hapoel Jerusalem final (0-0): score · stats · lineups | Israeli Premier League - 懂球帝",
+      "body": "Maccabi Tel Aviv – Hapoel Jerusalem final (0-0): score · stats · lineups | Israeli Premier League &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JWnUzMmRBM1VhRDBhZnhvcWpfNVNGbTY3UXB4eVpnei1hcGRUSldzRmhodHIxd1Bkb1dlSC0yWXNvanl0bU9YYnphRVZ3azFuNDFz?oc=5",
+      "ts": "2026-12-12T17:00:00+00:00"
+    },
     {
       "id": "maccabitelavivhapoeljerusalemlivestreamlineupsisraelipremierleagueallfootball懂球帝",
       "kind": "squad",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtMC1XLWk4bnpFZUZJYkU1TmZlSWo2Vmhza0NrWjJ6d2tFVHZ1cjJwS2hmZms4X2kxLVVWa0V3X1JkLU4xY1dMZVBOZDZDWmlnaU00?oc=5",
       "ts": "2026-12-02T13:25:27+00:00"
-    },
-    {
-      "id": "maccabitelavivfixtures202627scheduleandresultsallfootball懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 2",
-      "title": "Maccabi Tel Aviv fixtures 2026/27: schedule and results | All Football - 懂球帝",
-      "body": "Maccabi Tel Aviv fixtures 2026/27: schedule and results | All Football &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40NXNFNGotRzVfUVpsM3E2OHVVSllzTTJaSl9Na3pTM0NNaUZtOWRFZnkzSl9OVlViRlJQa09PclI5MWNrU0VGaWNDbjREd09IbUpmMXY5ekk2MVB5?oc=5",
-      "ts": "2026-12-02T08:26:26+00:00"
     }
   ]
 }
