@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-12T11:31:55.840673+00:00",
+  "updated_at": "2026-12-13T01:15:49.031270+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivhapoeljerusalemlivestreamlineupsisraelipremierleagueallfootball懂球帝",
+      "kind": "squad",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 12",
+      "title": "Maccabi Tel Aviv – Hapoel Jerusalem – live · stream · lineups | Israeli Premier League | All Football - 懂球帝",
+      "body": "Maccabi Tel Aviv – Hapoel Jerusalem – live · stream · lineups | Israeli Premier League | All Football &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlU0VLOWI4ZmxYYjBGS3JVSUxzUk1DQlpjeEFobWpSX2JFaVRaTURuUTBKT09HaWNud3hwZU91VGFCYzFEbjB0NnlwYzdsenln?oc=5",
+      "ts": "2026-12-12T17:00:00+00:00"
+    },
     {
       "id": "maccabitelavivvshapoeljerusalemoddslines懂球帝",
       "kind": "match",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40NXNFNGotRzVfUVpsM3E2OHVVSllzTTJaSl9Na3pTM0NNaUZtOWRFZnkzSl9OVlViRlJQa09PclI5MWNrU0VGaWNDbjREd09IbUpmMXY5ekk2MVB5?oc=5",
       "ts": "2026-12-02T08:26:26+00:00"
-    },
-    {
-      "id": "maccabitelavivcornersandcardsstats202526懂球帝",
-      "kind": "europe",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 1",
-      "title": "Maccabi Tel Aviv corners and cards stats 2025/26 - 懂球帝",
-      "body": "Maccabi Tel Aviv corners and cards stats 2025/26 &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwXzFPYVY4azI4bEpucEhMbUMxOGhSNHlRQTU1cXI3d1FNNE5kcU5tYjBVLXVTUEExVTJ5RElwbWFfUkdfWWZpWTBzdW1vQm5mS1pXRFhEXzZaQy15czZLblp4b2tpQQ?oc=5",
-      "ts": "2026-12-01T19:11:30+00:00"
     }
   ]
 }
