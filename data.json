@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-17T10:36:56.285844+00:00",
+  "updated_at": "2026-12-17T15:52:06.451760+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivstatsgoalscornerscardsfoulsshotsandysbetclub",
+      "kind": "news",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Andy's Bet Club",
+      "translated": false,
+      "time": "Dec 17",
+      "title": "Maccabi Tel Aviv Stats: Goals, Corners, Cards, Fouls & Shots - Andy's Bet Club",
+      "body": "Maccabi Tel Aviv Stats: Goals, Corners, Cards, Fouls & Shots &nbsp;&nbsp; Andy's Bet Club",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FWEJHUnY5Mm1odi1tQVRobm55Z2FIcUVGVXRieUZwbzRmZ0xVZ3NLMkNWTTZsSXBFRTZEaDRxb2x0Y1pmaE8zREdoQk0xVVE0UmpRQUtLeUtPa0NTcnBPY0FwM3QyV3NhRUVwODBla19QX0s3eER4aTdSdTI?oc=5",
+      "ts": "2026-12-17T10:36:29+00:00"
+    },
     {
       "id": "fcalashkertmaccabitelavivlineupuefaconferenceleaguefootballtntsports",
       "kind": "europe",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OWm1LLU1uVHg3ZEhrTGZnVFpiQ2d3NHRrVE9ONDVsMldrcG9mR3lzUGItU2Y0b1dBNWhUbmY3VnhacHBoa2RseTlVUWliTG95N1RwZVdvWXlqUQ?oc=5",
       "ts": "2026-12-03T00:19:19+00:00"
-    },
-    {
-      "id": "highlightsmaccabitelavivvsazmaccabitelaviv00azgoalsandkeymomentsallfootball懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 2",
-      "title": "Highlights Maccabi Tel Aviv vs AZ: Maccabi Tel Aviv 0-0 AZ, goals and key moments | All Football - 懂球帝",
-      "body": "Highlights Maccabi Tel Aviv vs AZ: Maccabi Tel Aviv 0-0 AZ, goals and key moments | All Football &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1INWEyOUV1WEJXUW9vQVF1dkJHNEllZDcwWUVqWjVjNmtFMTQzNmNkaThhWGNXTk9RSHVDak94NjI0cnBzZFJqVTdrbTR4TDNLMEpsc2F3R2l6Zw?oc=5",
-      "ts": "2026-12-02T22:14:29+00:00"
     }
   ]
 }
