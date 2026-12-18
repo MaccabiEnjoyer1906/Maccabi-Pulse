@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-18T01:01:26.741534+00:00",
+  "updated_at": "2026-12-18T06:43:22.050683+00:00",
   "stories": [
+    {
+      "id": "breiðablikmaccabitelavivrelatedvideoslivefootballupdatestntsports",
+      "kind": "europe",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "TNT Sports",
+      "translated": false,
+      "time": "Dec 17",
+      "title": "Breiðablik - Maccabi Tel Aviv Related Videos: Live Football Updates - TNT Sports",
+      "body": "Breiðablik - Maccabi Tel Aviv Related Videos: Live Football Updates &nbsp;&nbsp; TNT Sports",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMlRlWTRzbzE3V0ZyaXQzOWl2VE1QU2JkM2ZJOC14WDMxUVhkRzQyUDRsUllHU01Fc1B1aDFBRm9tbFZVbDlJNGN6YjVlVFRMQU0weVp4bnRxRWQtUGRYSnVoZzJJbzlOd2cyWE5FRF9YR211aGhRUGJpOFIxWEdWRWRfSU16SnRWZmM5bzkyQ2VvQTd1eDBQNUUyQnBpcmI5Zmt2UDViZjUtemZQQXM4UEVYcXRZZllnWkpfc3lZTV9yTWVyVWktbGhSUUZwUQ?oc=5",
+      "ts": "2026-12-17T20:23:55+00:00"
+    },
     {
       "id": "maccabitelavivstatsgoalscornerscardsfoulsshotsandysbetclub",
       "kind": "news",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9URmNGUW13MDBsLUc4QWVPWFpRUWZCdDF0VnRsdkNtdUpjOEpYZDYyRjFPYnQ5emRyRmtnTEtBTW1RNkE4b2dyUHdxRUZGUFZrYWZMQ2dUV3ZIamY1OXVtc0M2bw?oc=5",
       "ts": "2026-12-03T01:34:33+00:00"
-    },
-    {
-      "id": "highlightssarpsborg08vsmaccabitelavivsarpsborg0831maccabitelavivgoalsandkeymomentsallfootball懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Highlights Sarpsborg 08 vs Maccabi Tel Aviv: Sarpsborg 08 3-1 Maccabi Tel Aviv, goals and key moments | All Football - 懂球帝",
-      "body": "Highlights Sarpsborg 08 vs Maccabi Tel Aviv: Sarpsborg 08 3-1 Maccabi Tel Aviv, goals and key moments | All Football &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OWm1LLU1uVHg3ZEhrTGZnVFpiQ2d3NHRrVE9ONDVsMldrcG9mR3lzUGItU2Y0b1dBNWhUbmY3VnhacHBoa2RseTlVUWliTG95N1RwZVdvWXlqUQ?oc=5",
-      "ts": "2026-12-03T00:19:19+00:00"
     }
   ]
 }
