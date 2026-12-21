@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:32:41.202513+00:00",
+  "updated_at": "2026-12-21T20:18:11.682812+00:00",
   "stories": [
     {
       "id": "maccabitelavivstatsgoalscornerscardsfoulsshotsandysbetclub",
@@ -84,6 +84,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjM0M0txSktUNXh0dVVuV2xxbUZrM1B5eFhvcVVBbW5UQjg3ZVAybzNIdFBpTVBLLV9XNFhJTDZTZWVuY1VJR0REdWh3ekVvS0tXRHhYdWR6NHBPaWMyVnAxLVBBWXAwbE8zOVJBVmFKLXpTTWF0QjJvWUdMbDZScmdISi1vOURHMEtEb0NFVjg0LVg1bXQ0Ml9vc2FPMGJhRUVDSzRqUzF1THNkbDVrSWhKQTVZNnlrVTJnMUNLVlFyLUNoTFdjajE3eU4?oc=5",
       "ts": "2026-12-15T13:38:48+00:00"
+    },
+    {
+      "id": "jerusalemmaccabitelavivpickupleaguevictoriesthejerusalempost",
+      "kind": "injury",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "The Jerusalem Post",
+      "translated": false,
+      "time": "Dec 15",
+      "title": "Jerusalem, Maccabi Tel Aviv pick up league victories - The Jerusalem Post",
+      "body": "Jerusalem, Maccabi Tel Aviv pick up league victories &nbsp;&nbsp; The Jerusalem Post",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fbFRKRmRyUm42WE9pc2xtbzIwTkJKQXRtN1RBVTRrajFUaDNjSnlwbXpRTG1JUmNteVJUTnFNakQ4SzgwUHZVRTEtM1BPR2VxVGpzSUZWYk54ajNMTFJSQ3BNcXRTUQ?oc=5",
+      "ts": "2026-12-15T13:28:47+00:00"
     },
     {
       "id": "maccabihaifavsmaccabitelavivpredictioncorrectscorebettingtipsisraelipremierleague懂球帝",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fY1VNUjdoeU1fQmc1cE9HVWJPZ010c2FfT3FkUUZBMzJMVk1nWkxYaC1UeHU1T1ZLTGUyVnN1dlFoVGMycWpoZTFYWW04eDNobTE4UzJsek04WVlqM3B6Q1d3SVl3dw?oc=5",
       "ts": "2026-12-03T04:54:54+00:00"
-    },
-    {
-      "id": "maccabitelavivgoalsstats202122israelipremierleagueover25bttsandcleansheetsallfootball懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv Goals Stats 2021/22 (Israeli Premier League): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝",
-      "body": "Maccabi Tel Aviv Goals Stats 2021/22 (Israeli Premier League): Over 2.5, BTTS and Clean Sheets | All Football &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0NWZXanFVMjNoUFQwbzZOREFzbDVTbFdlUW56TkUxZllXS3BxZXVvc2tDU3hWSmpWdjFybWQ4eGE4MHRld0g3U3FxSUhQUVlxT0dsRXM0UUZweFdkSHltYUFpWQ?oc=5",
-      "ts": "2026-12-03T04:01:30+00:00"
     }
   ]
 }
