@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:05:48.707011+00:00",
+  "updated_at": "2026-12-23T23:33:14.834620+00:00",
   "stories": [
     {
       "id": "2026maccabitelavivtransfersespn",
@@ -42,6 +42,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa21VaXBvTk5CVHpEUkZtcmhLalNIQkRKN2dPbDVfVkVjdFczUEVCRWRPSHdaYm0yd1daZDFzSE9fR1Z5M2kxbGl1VXZoUzQ4NmZWbXdEUm83SDF6RUYzbEpZb2xUZ2NmWjJyTDdJZ0tZQl9ra1FlYUUyMGszT2ljNjRIN1RfWHpnMHJTWXA2YVh1dmVTQ3M2NzdlbnFwUFRha09reVVnTmNpZkJ1d2R4VUJrbkM1ZUZF?oc=5",
       "ts": "2026-12-21T10:22:59+00:00"
+    },
+    {
+      "id": "maccabihaifavsmaccabitelavivlivescoreh2handlineupssofascore",
+      "kind": "squad",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Sofascore",
+      "translated": false,
+      "time": "Dec 21",
+      "title": "Maccabi Haifa vs Maccabi Tel Aviv live score, H2H and lineups - Sofascore",
+      "body": "Maccabi Haifa vs Maccabi Tel Aviv live score, H2H and lineups &nbsp;&nbsp; Sofascore",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGxBU2tHb0cwTzNoQkJweENnc2lCLVlxMFpRVTFVZzc3cHBkc3JWWExONVQ3NmRpZWt0eTBnWkNEb0pNam0yMjhMWHR4S1ZxOWN6UzRjd28xMkNZM0RONkpDRGltYUpRTkNfZTFQY2NCem05QWYwWks5a2ZkOVpSQlhpaDFFdw?oc=5",
+      "ts": "2026-12-21T08:00:00+00:00"
     },
     {
       "id": "breiðablikmaccabitelavivrelatedvideoslivefootballupdatestntsports",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmVvdU9VbjJzOXNvZlV5bVUzaWU2Y1N6QnhNWTNTd1dCNXJ2dkwtbk90dVFQWXc4RWI0WkhIUE1MdWRZdjlpRFlSQlBrV19SZG1zc3lGRFk0OFo4WGN4cEtFUQ?oc=5",
       "ts": "2026-12-03T07:28:00+00:00"
-    },
-    {
-      "id": "highlightsmaccabitelavivvsmaribormaccabitelaviv22mariborgoalsandkeymomentsallfootball懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Highlights Maccabi Tel Aviv vs Maribor: Maccabi Tel Aviv 2-2 Maribor, goals and key moments | All Football - 懂球帝",
-      "body": "Highlights Maccabi Tel Aviv vs Maribor: Maccabi Tel Aviv 2-2 Maribor, goals and key moments | All Football &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rZ3BjQmlTcGhkOEJLWmFUSEVRX0hYMWhybkRRSlAzVVhBTkZreFdnbG5iUXNuTFEzbHNxZ3pTMTN0eFdMdTZYa084cjRvWGcyRDUyTkliMC1nZw?oc=5",
-      "ts": "2026-12-03T05:11:32+00:00"
     }
   ]
 }
