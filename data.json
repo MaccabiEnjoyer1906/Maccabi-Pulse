@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23T10:58:16.241639+00:00",
+  "updated_at": "2026-12-23T11:36:30.146692+00:00",
   "stories": [
+    {
+      "id": "2026maccabitelavivtransfersespn",
+      "kind": "transfer",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "ESPN",
+      "translated": false,
+      "time": "Dec 21",
+      "title": "2026 Maccabi Tel-Aviv Transfers - ESPN",
+      "body": "2026 Maccabi Tel-Aviv Transfers &nbsp;&nbsp; ESPN",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BUmtvNmVtRFRnMkZoZkFqT3hKUG1FTzNJMDZkZi1sR1FIcWkzVzlWenlyb0tTZ1l5Rlo4dm5LZGt0ekNMS3ItY0pWUmI5NzZFb1hCbUdHeGpZenpqV2ZCTklxaGlTU0FOS0hMME0yeGFMSU9NdXNicjBEa09TcWs?oc=5",
+      "ts": "2026-12-21T17:54:43+00:00"
+    },
     {
       "id": "maccabitelavivstatsgoalscornerscardsfoulsshotsandysbetclub",
       "kind": "news",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rZ3BjQmlTcGhkOEJLWmFUSEVRX0hYMWhybkRRSlAzVVhBTkZreFdnbG5iUXNuTFEzbHNxZ3pTMTN0eFdMdTZYa084cjRvWGcyRDUyTkliMC1nZw?oc=5",
       "ts": "2026-12-03T05:11:32+00:00"
-    },
-    {
-      "id": "maccabitelavivcornersandcardsstats202627懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv corners and cards stats 2026/27 - 懂球帝",
-      "body": "Maccabi Tel Aviv corners and cards stats 2026/27 &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fY1VNUjdoeU1fQmc1cE9HVWJPZ010c2FfT3FkUUZBMzJMVk1nWkxYaC1UeHU1T1ZLTGUyVnN1dlFoVGMycWpoZTFYWW04eDNobTE4UzJsek04WVlqM3B6Q1d3SVl3dw?oc=5",
-      "ts": "2026-12-03T04:54:54+00:00"
     }
   ]
 }
