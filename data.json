@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-24T06:19:24.229599+00:00",
+  "updated_at": "2026-12-24T10:57:58.809213+00:00",
   "stories": [
+    {
+      "id": "besiktasmaccabitelaviv13flashscorecom",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Flashscore.com",
+      "translated": false,
+      "time": "Dec 23",
+      "title": "Besiktas - Maccabi Tel Aviv 1-3 - Flashscore.com",
+      "body": "Besiktas - Maccabi Tel Aviv 1-3 &nbsp;&nbsp; Flashscore.com",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlZoMDJpMXpNQ1lzWERGemtXRUlCalJHQnVSdlhWaWNGcDRJdExDcUFRZnNLU1hfSER4OUJjWVd3WEw3bU1QeWFMWFpHeTR5TVR3ZmhDb1JRNE5wWVpGZGNILWVzVmZNdnI3SDViNHZXazZ4VGhzdU03a2RaUm5xOUxpTmluUkNfYVgxbDBNbw?oc=5",
+      "ts": "2026-12-23T04:53:04+00:00"
+    },
     {
       "id": "2026maccabitelavivtransfersespn",
       "kind": "transfer",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pUWs2bmoxMEtXWDgxYlYzZEVDbmdIS2NUaW9HZHkxelVTSjYyVTNlS1M5U09jS3MtaWl0eVpmT3JhczEtWTB1bXVHUHZhbWk3Q2xLOU5FSDlJUHhXVVZDTUFrb3I?oc=5",
       "ts": "2026-12-03T07:49:40+00:00"
-    },
-    {
-      "id": "maccabitelavivgoalsstats202223israelipremierleagueover25bttsandcleansheetsallfootball懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv Goals Stats 2022/23 (Israeli Premier League): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝",
-      "body": "Maccabi Tel Aviv Goals Stats 2022/23 (Israeli Premier League): Over 2.5, BTTS and Clean Sheets | All Football &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmVvdU9VbjJzOXNvZlV5bVUzaWU2Y1N6QnhNWTNTd1dCNXJ2dkwtbk90dVFQWXc4RWI0WkhIUE1MdWRZdjlpRFlSQlBrV19SZG1zc3lGRFk0OFo4WGN4cEtFUQ?oc=5",
-      "ts": "2026-12-03T07:28:00+00:00"
     }
   ]
 }
