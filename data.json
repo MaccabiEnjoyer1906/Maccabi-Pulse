@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:57:58.809213+00:00",
+  "updated_at": "2026-12-24T14:54:18.432851+00:00",
   "stories": [
     {
       "id": "besiktasmaccabitelaviv13flashscorecom",
@@ -56,6 +56,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa21VaXBvTk5CVHpEUkZtcmhLalNIQkRKN2dPbDVfVkVjdFczUEVCRWRPSHdaYm0yd1daZDFzSE9fR1Z5M2kxbGl1VXZoUzQ4NmZWbXdEUm83SDF6RUYzbEpZb2xUZ2NmWjJyTDdJZ0tZQl9ra1FlYUUyMGszT2ljNjRIN1RfWHpnMHJTWXA2YVh1dmVTQ3M2NzdlbnFwUFRha09reVVnTmNpZkJ1d2R4VUJrbkM1ZUZF?oc=5",
       "ts": "2026-12-21T10:22:59+00:00"
+    },
+    {
+      "id": "maccabihaifamaccabitelaviv01flashscorecom",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Flashscore.com",
+      "translated": false,
+      "time": "Dec 21",
+      "title": "Maccabi Haifa - Maccabi Tel Aviv 0-1 - Flashscore.com",
+      "body": "Maccabi Haifa - Maccabi Tel Aviv 0-1 &nbsp;&nbsp; Flashscore.com",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZElLbmZBZFByeHozRTMwREhYRTFaRVQ2QlFNQ1VFaUNUaVFDUTRCYTJxVTRJWUgxZ1hUcURFcU5XaWttWXFnMERHVkJkLVBRSTNUX29xU00tYnQ4Nm9sMG1HSlFKT0MtS3BMUEF0R3NZcXFVdklRbVJDdDRrSzRrRFVYZ0taeFBqMFhmRWhQakl6Tllic0E?oc=5",
+      "ts": "2026-12-21T08:00:00+00:00"
     },
     {
       "id": "maccabihaifavsmaccabitelavivlivescoreh2handlineupssofascore",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yU2p5d0llUDYtbVdRUmtjSmhncUVHbGZKRW1sWjZpclg3SUpPWEVLLV9FQkU1STlnWFVOcEJFd2gxNFJtNzdkY0tORnBid2xIbkhDUThLR2lIUjNaTXpRRXVn?oc=5",
       "ts": "2026-12-03T08:14:36+00:00"
-    },
-    {
-      "id": "maccabitelavivcornersandcardsstats201617懂球帝",
-      "kind": "europe",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv corners and cards stats 2016/17 - 懂球帝",
-      "body": "Maccabi Tel Aviv corners and cards stats 2016/17 &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pUWs2bmoxMEtXWDgxYlYzZEVDbmdIS2NUaW9HZHkxelVTSjYyVTNlS1M5U09jS3MtaWl0eVpmT3JhczEtWTB1bXVHUHZhbWk3Q2xLOU5FSDlJUHhXVVZDTUFrb3I?oc=5",
-      "ts": "2026-12-03T07:49:40+00:00"
     }
   ]
 }
