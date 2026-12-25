@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-24T23:16:56.405574+00:00",
+  "updated_at": "2026-12-25T01:25:25.284345+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivbeatsmaccabihaifa10asvardisallowsgoalovercupthejerusalempost",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "The Jerusalem Post",
+      "translated": false,
+      "time": "Dec 24",
+      "title": "Maccabi Tel Aviv beats Maccabi Haifa 1-0 as VAR disallows goal over cup - The Jerusalem Post",
+      "body": "Maccabi Tel Aviv beats Maccabi Haifa 1-0 as VAR disallows goal over cup &nbsp;&nbsp; The Jerusalem Post",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HMDBBSVMtdmlzWFdhQzBjSXljLTlBaG9QemFJMjBTa1RhNGItVG96V3dLbGhjTFdBOGhfT2F1d1YwbF9pNl9iYmpHSnZ1MDFBS1VoYi1WbGlNeG9nalRVajV4WFRUSUU?oc=5",
+      "ts": "2026-12-24T19:57:31+00:00"
+    },
     {
       "id": "maccabitelavivwfcvsbnotnetanyafcon24dec1600inisraelligaalwomenfootballcomnigerialivebettingfootballcom",
       "kind": "match",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DakZkZFdDUUNJdUdyS3duRVNyUUN5cGxCTDNqM2VXWDZVTFc4N2haZ0Y0Y0NqSGNFTndBLWNhNk5jLWVORlQyNnd5UWRsaTg?oc=5",
       "ts": "2026-12-03T09:48:00+00:00"
-    },
-    {
-      "id": "maccabitelavivcornersandcardsstats201516懂球帝",
-      "kind": "europe",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv corners and cards stats 2015/16 - 懂球帝",
-      "body": "Maccabi Tel Aviv corners and cards stats 2015/16 &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CeTd1TFBKYklNOHhySFkxb0RYcEdoTVhmb2ZzSEZnVEpvNkp1Nmg4a1NMcmJnMzl2M1VGdnZBZTU1VzBCbUxrWHNnRHFianJ3amFLNG96cWttOE1qa3JLbEhXUW8?oc=5",
-      "ts": "2026-12-03T09:43:12+00:00"
     }
   ]
 }
