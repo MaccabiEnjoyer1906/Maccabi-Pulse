@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-25T21:58:26.344048+00:00",
+  "updated_at": "2026-12-25T23:13:24.636640+00:00",
   "stories": [
+    {
+      "id": "confirmednickblackmansignsformaccabitelavivwwwfootballtransferscom",
+      "kind": "transfer",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "www.footballtransfers.com",
+      "translated": false,
+      "time": "Dec 25",
+      "title": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv - www.footballtransfers.com",
+      "body": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv &nbsp;&nbsp; www.footballtransfers.com",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDBhMXhsd3RWeXVEZnI2UXNaaDdNdUxkN0FObE5GaHdCNjVleGZKU2xyZTRwYmp4bkFLbmFCTENhQ3ROQkwtbVJEYVZ5cXpsZHRpeVR2LU92MExtaXk0aUhpTFNHTnhtVVVHUVByYXV1eGtRYzdHSmNYaFhwSUlSMTR0bnREcHIwMnpTU0pweTVqeUpNeGQySlRGQnRSRUpHbVlMdVRmdUR0WmM?oc=5",
+      "ts": "2026-12-25T06:02:04+00:00"
+    },
     {
       "id": "maccabitelavivbeatsmaccabihaifa10asvardisallowsgoalovercupthejerusalempost",
       "kind": "match",
@@ -685,20 +699,6 @@
       "body": "Maccabi Tel Aviv vs Ironi Tiberias head-to-head: both teams scored in all 4 meetings &nbsp;&nbsp; 懂球帝",
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UbnMtNE1rdGdlWEVnUkR2cFJKQW55LUFaQkNlb2ltTl95ZnFUVHUwLW5HUWZhQUZMdmJCNzRiTUF2RVhSYTBpakRwakZVUUE?oc=5",
-      "ts": "2026-12-03T09:49:00+00:00"
-    },
-    {
-      "id": "maccabitelavivvsironitiberiaspreviewunbeatenin13leaguematches懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv vs Ironi Tiberias preview: unbeaten in 13 league matches - 懂球帝",
-      "body": "Maccabi Tel Aviv vs Ironi Tiberias preview: unbeaten in 13 league matches &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00UjJpSG5tLUplTW1JRWFibkVyeS02cHVCTVJxLVVQVTFoQXFBcVREbXI5VGEyMnJ4R2R1Qi0wY0UybjhTQTFZcDFwOFhjQmc?oc=5",
       "ts": "2026-12-03T09:49:00+00:00"
     }
   ]
