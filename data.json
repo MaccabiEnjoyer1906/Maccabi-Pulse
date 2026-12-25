@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:08:52.718042+00:00",
+  "updated_at": "2026-12-25T16:39:39.034193+00:00",
   "stories": [
     {
       "id": "maccabitelavivbeatsmaccabihaifa10asvardisallowsgoalovercupthejerusalempost",
@@ -42,6 +42,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlZoMDJpMXpNQ1lzWERGemtXRUlCalJHQnVSdlhWaWNGcDRJdExDcUFRZnNLU1hfSER4OUJjWVd3WEw3bU1QeWFMWFpHeTR5TVR3ZmhDb1JRNE5wWVpGZGNILWVzVmZNdnI3SDViNHZXazZ4VGhzdU03a2RaUm5xOUxpTmluUkNfYVgxbDBNbw?oc=5",
       "ts": "2026-12-23T04:53:04+00:00"
+    },
+    {
+      "id": "hapoelhaifamaccabitelavivtabelligathaalstillingforzafootball",
+      "kind": "news",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Forza Football",
+      "translated": false,
+      "time": "Dec 22",
+      "title": "Hapoel Haifa - Maccabi Tel Aviv, Tabel, Ligat Ha`Al Stilling - Forza Football",
+      "body": "Hapoel Haifa - Maccabi Tel Aviv, Tabel, Ligat Ha`Al Stilling &nbsp;&nbsp; Forza Football",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDZBbDVHTGVvN2tDVm5JaFNkT3RDVThwcFBPdENqRVk4a1pxSDV6djhycUh3SHZFT2UwXzVtQ2NlelRpNWRRZ2hZci13RkZjbDVWd2ZMd0NhNGNLSF9Fb2M2YllQRlp6Xy1qd2pYQVhsTDBxR0NUWkRTMXpXT0F2MWpQUDJ4YjFf?oc=5",
+      "ts": "2026-12-22T04:09:45+00:00"
     },
     {
       "id": "2026maccabitelavivtransfersespn",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00UjJpSG5tLUplTW1JRWFibkVyeS02cHVCTVJxLVVQVTFoQXFBcVREbXI5VGEyMnJ4R2R1Qi0wY0UybjhTQTFZcDFwOFhjQmc?oc=5",
       "ts": "2026-12-03T09:49:00+00:00"
-    },
-    {
-      "id": "maccabitelavivvsironitiberiasgoalspredictionabout33goalsexpected懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv vs Ironi Tiberias goals prediction: about 3.3 goals expected - 懂球帝",
-      "body": "Maccabi Tel Aviv vs Ironi Tiberias goals prediction: about 3.3 goals expected &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DakZkZFdDUUNJdUdyS3duRVNyUUN5cGxCTDNqM2VXWDZVTFc4N2haZ0Y0Y0NqSGNFTndBLWNhNk5jLWVORlQyNnd5UWRsaTg?oc=5",
-      "ts": "2026-12-03T09:48:00+00:00"
     }
   ]
 }
