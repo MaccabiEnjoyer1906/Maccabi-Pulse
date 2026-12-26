@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-26T10:39:14.015128+00:00",
+  "updated_at": "2026-12-26T16:29:14.572825+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivfcvshapoelhaderafclivescoreresultstatsfootballcom",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Football.com",
+      "translated": false,
+      "time": "Dec 26",
+      "title": "Maccabi Tel Aviv FC vs Hapoel Hadera FC live score, result & stats - Football.com",
+      "body": "Maccabi Tel Aviv FC vs Hapoel Hadera FC live score, result & stats &nbsp;&nbsp; Football.com",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGpJUHlkbU12V2dSejRtMlJPalRjZUx6MWVtTUVaMl85OTVwSTl6QUxtT3k2MVBNQ3E5akZMSmtZT0J4Z2lXNTJIckZrUUthUDI0VUk4OU5tR2tJTlV6MFNQTHc1SGtub1VTTG1fLXYydEtSU2dQM0szZDRscExnQlZNakNtTHlJODEzZHR1b3BRcEdyWFRYUWNNNlJ5Wk9FRXp3?oc=5",
+      "ts": "2026-12-26T06:23:09+00:00"
+    },
     {
       "id": "confirmednickblackmansignsformaccabitelavivwwwfootballtransferscom",
       "kind": "transfer",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2Q1UEhIUmh4MzFEUjRSdmlkdFRaYmxzaEJFLUx0QUY0bW9KNmhmdU5GQXFLMUZIMzREc2M4aWJlTHVXZ1oxYmFvdmJqZWdUWmQ5MnhWR0RaRFF6UGZXN1dzNGFDQk5keGg5OFJTcTJTUzVYV2o2R0RNVUJNQmtNUGc3enBUa29fUmlj?oc=5",
       "ts": "2026-12-03T10:08:40+00:00"
-    },
-    {
-      "id": "maccabitelavivvsironitiberiasheadtoheadbothteamsscoredinall4meetings懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv vs Ironi Tiberias head-to-head: both teams scored in all 4 meetings - 懂球帝",
-      "body": "Maccabi Tel Aviv vs Ironi Tiberias head-to-head: both teams scored in all 4 meetings &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UbnMtNE1rdGdlWEVnUkR2cFJKQW55LUFaQkNlb2ltTl95ZnFUVHUwLW5HUWZhQUZMdmJCNzRiTUF2RVhSYTBpakRwakZVUUE?oc=5",
-      "ts": "2026-12-03T09:49:00+00:00"
     }
   ]
 }
