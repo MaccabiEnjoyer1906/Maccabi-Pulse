@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-28T03:24:35.257711+00:00",
+  "updated_at": "2026-12-28T09:55:27.847299+00:00",
   "stories": [
+    {
+      "id": "maccabitelaviv10alashkertmartuni3006matchreport365scores",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "365Scores",
+      "translated": false,
+      "time": "Dec 27",
+      "title": "Maccabi Tel Aviv 1 - 0 Alashkert Martuni (30/06) - Match Report - 365Scores",
+      "body": "Maccabi Tel Aviv 1 - 0 Alashkert Martuni (30/06) - Match Report &nbsp;&nbsp; 365Scores",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakR6dFVfUUgxeEhDMHpFeFc4cF96eWhfSi1CZEdiY0F5cFlhN3ZodFN3WllaYUYxY2tVemtTYWh4amhEbVVlNnNfRkpEVkNqUnJlZnFxRDd3VlBxNE9ncjFrNkR6dHg0RFYwSVJHbTRRX3J2aXNiM281OHZtajd1TEVjRXBjbmJfbnJmU2pPcjVsWUVGZ1JrYkptVjlLWDNjdDBBV3VhZmJnSlMtWHZkbGtNX3lVUQ?oc=5",
+      "ts": "2026-12-27T13:44:28+00:00"
+    },
     {
       "id": "hapoeltelavivfcvsmaccabitelavivfcon27dec1800inisraelstatecupfootballcomghanalivebettingfootballcom",
       "kind": "match",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PeF9BUTZqUl8yaEF0Slk3NG5vdTh2V2twWU5LV3hDWnlDNHB0VUJiY2p2UVVvMnlwWWNESWZvTEdTc1hqSFRvY3RoanhBQTdScF94ZFNmWE1fc3ZpeGpSRXZQRWY?oc=5",
       "ts": "2026-12-03T14:35:28+00:00"
-    },
-    {
-      "id": "maccabitelavivvsironitiberiasasianhandicapoddsprediction25line懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 3",
-      "title": "Maccabi Tel Aviv vs Ironi Tiberias Asian Handicap & Odds Prediction: -2.5 Line - 懂球帝",
-      "body": "Maccabi Tel Aviv vs Ironi Tiberias Asian Handicap & Odds Prediction: -2.5 Line &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FSzBNQkJZV25zRGVPVGpCWmVmX3IyVVIzQXItdFZZTTNUWFl1dTM0M3I2bnlYM0Q0NnBNMHpHajR4VEwwTHNiZEw4N0NIUkU?oc=5",
-      "ts": "2026-12-03T11:51:00+00:00"
     }
   ]
 }
