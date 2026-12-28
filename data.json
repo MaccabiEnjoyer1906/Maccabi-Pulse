@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:52:40.598414+00:00",
+  "updated_at": "2026-12-28T23:01:59.511393+00:00",
   "stories": [
     {
       "id": "maccabitelaviv10alashkertmartuni3006matchreport365scores",
@@ -46,16 +46,17 @@
     {
       "id": "confirmednickblackmansignsformaccabitelavivwwwfootballtransferscom",
       "kind": "transfer",
-      "level": "early",
-      "label": "Early rumor",
+      "level": "strong",
+      "label": "Romano report",
       "source": "www.footballtransfers.com",
       "translated": false,
       "time": "Dec 25",
       "title": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv - www.footballtransfers.com",
       "body": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv &nbsp;&nbsp; www.footballtransfers.com",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "why": "Why this label: Linked to Fabrizio Romanoâs reporting; credible, but not confirmed by the club.",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDBhMXhsd3RWeXVEZnI2UXNaaDdNdUxkN0FObE5GaHdCNjVleGZKU2xyZTRwYmp4bkFLbmFCTENhQ3ROQkwtbVJEYVZ5cXpsZHRpeVR2LU92MExtaXk0aUhpTFNHTnhtVVVHUVByYXV1eGtRYzdHSmNYaFhwSUlSMTR0bnREcHIwMnpTU0pweTVqeUpNeGQySlRGQnRSRUpHbVlMdVRmdUR0WmM?oc=5",
-      "ts": "2026-12-25T06:02:04+00:00"
+      "ts": "2026-12-25T06:02:04+00:00",
+      "romano": true
     },
     {
       "id": "maccabitelavivbeatsmaccabihaifa10asvardisallowsgoalovercupthejerusalempost",
