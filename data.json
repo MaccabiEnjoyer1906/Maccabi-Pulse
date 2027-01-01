@@ -1,6 +1,34 @@
 {
-  "updated_at": "2027-01-01T11:21:14.639206+00:00",
+  "updated_at": "2027-01-01T18:34:37.675195+00:00",
   "stories": [
+    {
+      "id": "maccabitelavivvshapoelbeersheva31matchhighlights懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 30",
+      "title": "Maccabi Tel Aviv vs Hapoel Beer Sheva (3-1) · Match highlights - 懂球帝",
+      "body": "Maccabi Tel Aviv vs Hapoel Beer Sheva (3-1) · Match highlights &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JSTg5OHZWc2dzdnREM2tiSDdKZ2xHWFZVaXQtRTZQWHQ1YWswSXdCZV9VTmZWRnlVdEZhdm9yTFZCbEFVX3RGeUNPUm43bDNyVWZQa2Z3?oc=5",
+      "ts": "2026-12-30T18:30:00+00:00"
+    },
+    {
+      "id": "maccabitelaviv31hapoelbeershevasagivjehezkelhattrick懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 30",
+      "title": "Maccabi Tel Aviv 3-1 Hapoel Beer Sheva: Sagiv Jehezkel hat-trick - 懂球帝",
+      "body": "Maccabi Tel Aviv 3-1 Hapoel Beer Sheva: Sagiv Jehezkel hat-trick &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xUy0tcFlhUHB3eDYwR083RWY5MjhVN0poOFlMbzF4Z3poM1ZkOG5FcTFSSEV0MUlsMEpqbEhFZ2NFQ2VhTHlKdGptNGZhTmQxQkM0?oc=5",
+      "ts": "2026-12-30T08:00:00+00:00"
+    },
     {
       "id": "hapoeltelavivvsmaccabitelavivprematchbreakdownandanalysispreviewh2hformstats懂球帝",
       "kind": "match",
@@ -88,17 +116,16 @@
     {
       "id": "confirmednickblackmansignsformaccabitelavivwwwfootballtransferscom",
       "kind": "transfer",
-      "level": "strong",
-      "label": "Romano report",
+      "level": "early",
+      "label": "Early rumor",
       "source": "www.footballtransfers.com",
       "translated": false,
       "time": "Dec 25",
       "title": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv - www.footballtransfers.com",
       "body": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv &nbsp;&nbsp; www.footballtransfers.com",
-      "why": "Why this label: Linked to Fabrizio Romanoâs reporting; credible, but not confirmed by the club.",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDBhMXhsd3RWeXVEZnI2UXNaaDdNdUxkN0FObE5GaHdCNjVleGZKU2xyZTRwYmp4bkFLbmFCTENhQ3ROQkwtbVJEYVZ5cXpsZHRpeVR2LU92MExtaXk0aUhpTFNHTnhtVVVHUVByYXV1eGtRYzdHSmNYaFhwSUlSMTR0bnREcHIwMnpTU0pweTVqeUpNeGQySlRGQnRSRUpHbVlMdVRmdUR0WmM?oc=5",
-      "ts": "2026-12-25T06:02:04+00:00",
-      "romano": true
+      "ts": "2026-12-25T06:02:04+00:00"
     },
     {
       "id": "maccabitelavivbeatsmaccabihaifa10asvardisallowsgoalovercupthejerusalempost",
@@ -673,34 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FeHllejhHRlRQSmhjZnhvLTVHSlRYSDJ0UWs5UkNqR3BpZWdwT0lOZ3daYlp1bkhuZG9tcTVfWEkzUHJXZW1CZEVON1BadmpmRFhFcVBMdnYyZw?oc=5",
       "ts": "2026-12-05T05:18:11+00:00"
-    },
-    {
-      "id": "khazarlankaranvsmaccabitelavivhighlights懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 5",
-      "title": "Khazar Lankaran vs Maccabi Tel Aviv highlights - 懂球帝",
-      "body": "Khazar Lankaran vs Maccabi Tel Aviv highlights &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGUHdUNUpleDN1ZmgwUm81WFpRWFNNSEhlWDdURVJ4SGFPbWFmTkx3TFg3Zl8wZHdBR2phQkQzLXJZUGhoelZZSVNseDB3NXpVSWZtbGNRcTktUQ?oc=5",
-      "ts": "2026-12-05T05:10:31+00:00"
-    },
-    {
-      "id": "beitarjerusalemvsmaccabitelaviv00lineupsstatsreportisraelipremierleague懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 4",
-      "title": "Beitar Jerusalem vs Maccabi Tel Aviv 0-0: Line-ups, Stats & Report | Israeli Premier League - 懂球帝",
-      "body": "Beitar Jerusalem vs Maccabi Tel Aviv 0-0: Line-ups, Stats & Report | Israeli Premier League &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iemhONzhWMGpFaU5hVEdiNzJXSk9zdFVUa29HcEhiaS16NGd6eS1SVDI3WFZremNRVGZURE1jSmItWmQwcWdhUk9KcG1HaGNIXzVnOHk4NGFpQQ?oc=5",
-      "ts": "2026-12-04T03:57:47+00:00"
     }
   ]
 }
