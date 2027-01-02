@@ -1,6 +1,20 @@
 {
-  "updated_at": "2027-01-02T01:15:35.668712+00:00",
+  "updated_at": "2027-01-02T07:15:11.076094+00:00",
   "stories": [
+    {
+      "id": "sagivyehezkelhitshattrickasmaccabitelavivgoninepointsclearatthetop懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Jan 1",
+      "title": "Sagiv Yehezkel hits hat trick as Maccabi Tel Aviv go nine points clear at the top - 懂球帝",
+      "body": "Sagiv Yehezkel hits hat trick as Maccabi Tel Aviv go nine points clear at the top &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTQURsNXJuRUlfU2FoUV8xOEFuU09wREpNajNSYUE2c1IzVVhpMnBVSms5LUZMMlhQaFpKU2xrbml5Mm0yT3NCZzdYR3pkRFk?oc=5",
+      "ts": "2027-01-01T06:05:00+00:00"
+    },
     {
       "id": "maccabitelavivvshapoelbeersheva31matchhighlights懂球帝",
       "kind": "match",
@@ -686,20 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUi1ZRDRQWmRZb1A4OFBfZHdrandoelZwbnZqY3pudVVoRmYyOTVBWU1sMUdodlJTVFo5UTRLQ2gtWHBoYUhMdmpHTTNldWJ4UEFRYUwzNWl0ME1LTl9Na0Qxc2ZGa2lnSU9rd1F0bWg4UkJBWTgzYjlRZk9PbHZ3bW14N2wyRnlUelBxU2YzWFlNMTh6bkRV?oc=5",
       "ts": "2026-12-05T08:00:00+00:00"
-    },
-    {
-      "id": "maccabitelavivvskhazarlankaranhighlights懂球帝",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "懂球帝",
-      "translated": false,
-      "time": "Dec 5",
-      "title": "Maccabi Tel Aviv vs Khazar Lankaran highlights - 懂球帝",
-      "body": "Maccabi Tel Aviv vs Khazar Lankaran highlights &nbsp;&nbsp; 懂球帝",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FeHllejhHRlRQSmhjZnhvLTVHSlRYSDJ0UWs5UkNqR3BpZWdwT0lOZ3daYlp1bkhuZG9tcTVfWEkzUHJXZW1CZEVON1BadmpmRFhFcVBMdnYyZw?oc=5",
-      "ts": "2026-12-05T05:18:11+00:00"
     }
   ]
 }
