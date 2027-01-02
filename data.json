@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:27:14.728053+00:00",
+  "updated_at": "2027-01-02T20:18:49.967499+00:00",
   "stories": [
     {
       "id": "sagivyehezkelhitshattrickasmaccabitelavivgoninepointsclearatthetop懂球帝",
@@ -14,6 +14,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTQURsNXJuRUlfU2FoUV8xOEFuU09wREpNajNSYUE2c1IzVVhpMnBVSms5LUZMMlhQaFpKU2xrbml5Mm0yT3NCZzdYR3pkRFk?oc=5",
       "ts": "2027-01-01T06:05:00+00:00"
+    },
+    {
+      "id": "yehezkelhitsfirstcareerhattrickasmaccabitelavivbeathapoelbeersheva31懂球帝",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "懂球帝",
+      "translated": false,
+      "time": "Dec 31",
+      "title": "Yehezkel hits first career hat-trick as Maccabi Tel Aviv beat Hapoel Be'er Sheva 3-1 - 懂球帝",
+      "body": "Yehezkel hits first career hat-trick as Maccabi Tel Aviv beat Hapoel Be'er Sheva 3-1 &nbsp;&nbsp; 懂球帝",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DTU82WnN5em5DY2d0VzBsYXNSTzQ4blJaQTB2VE0wVjRjOExaaGpjNThVTXZ6OXZ0NFVkcGZ4YlhTQVZNOG05T21hNjNXUVU?oc=5",
+      "ts": "2026-12-31T12:04:00+00:00"
     },
     {
       "id": "maccabitelavivvshapoelbeersheva31matchhighlights懂球帝",
@@ -70,6 +84,20 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbE1yNTFydUFITnpQcmFKVnJUNGktRVlkOEVqQjFEM2xqamduZXJxVUJZTGc4UXRkWklndEdNR1ZzTVA4aFo1anZVOHNqb0VXZHlWaVB1ZE4zdkxmbEJLc0o3bS0xVVlETXhSMkdlUUd0cDN2eEJ1WV9BNVR6dnZ3enZCMURHN01obk50U0tQLUhybTRNVnY5STVxTUJjbC12bE5OazhxSk00b3h0QmUteUNRR2ROUVl3X0tPa0g5dy1TXzEtT0tUSDVVbTdkZV9qWk9uOQ?oc=5",
       "ts": "2026-12-29T11:56:18+00:00"
+    },
+    {
+      "id": "hapoeltelavivfcvsmaccabitelavivfcdecrypt",
+      "kind": "match",
+      "level": "early",
+      "label": "Early rumor",
+      "source": "Decrypt",
+      "translated": false,
+      "time": "Dec 28",
+      "title": "Hapoel Tel Aviv FC vs. Maccabi Tel Aviv FC - Decrypt",
+      "body": "Hapoel Tel Aviv FC vs. Maccabi Tel Aviv FC &nbsp;&nbsp; Decrypt",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2pFWDY1OEIwb3R6a2FNYlJfSjk5T1Z2b3JlX2U0UkFTRlYzalg1NDNubGVWMEhSdGJVanZxc2pwZURodTB1MWUxT2VXYnZta0FSTFZ5Yk5EMUpzdzNORTZCMndsZjJIcVZKcGVlQnd6X01wM3UtWEYxa0tOZENZcg?oc=5",
+      "ts": "2026-12-28T19:42:00+00:00"
     },
     {
       "id": "maccabitelaviv10alashkertmartuni3006matchreport365scores",
@@ -130,17 +158,16 @@
     {
       "id": "confirmednickblackmansignsformaccabitelavivwwwfootballtransferscom",
       "kind": "transfer",
-      "level": "strong",
-      "label": "Romano report",
+      "level": "early",
+      "label": "Early rumor",
       "source": "www.footballtransfers.com",
       "translated": false,
       "time": "Dec 25",
       "title": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv - www.footballtransfers.com",
       "body": "CONFIRMED: Nick Blackman signs for Maccabi Tel Aviv &nbsp;&nbsp; www.footballtransfers.com",
-      "why": "Why this label: Linked to Fabrizio Romanoâs reporting; credible, but not confirmed by the club.",
+      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDBhMXhsd3RWeXVEZnI2UXNaaDdNdUxkN0FObE5GaHdCNjVleGZKU2xyZTRwYmp4bkFLbmFCTENhQ3ROQkwtbVJEYVZ5cXpsZHRpeVR2LU92MExtaXk0aUhpTFNHTnhtVVVHUVByYXV1eGtRYzdHSmNYaFhwSUlSMTR0bnREcHIwMnpTU0pweTVqeUpNeGQySlRGQnRSRUpHbVlMdVRmdUR0WmM?oc=5",
-      "ts": "2026-12-25T06:02:04+00:00",
-      "romano": true
+      "ts": "2026-12-25T06:02:04+00:00"
     },
     {
       "id": "maccabitelavivbeatsmaccabihaifa10asvardisallowsgoalovercupthejerusalempost",
@@ -673,34 +700,6 @@
       "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX3FVek9uVmJYUmxTZ2xQUzNkNFl3cTB5YnVrbWZWMHh4d0pFMmpoTS05ZExBMDZ5TEhXSHpCbVJ6U09NRmJQSUd4di0zN2NVS3RnVHdYY01tUQ?oc=5",
       "ts": "2026-12-05T10:29:09+00:00"
-    },
-    {
-      "id": "maccabitelavivironitiberias20flashscorecom",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Flashscore.com",
-      "translated": false,
-      "time": "Dec 5",
-      "title": "Maccabi Tel Aviv - Ironi Tiberias 2-0 - Flashscore.com",
-      "body": "Maccabi Tel Aviv - Ironi Tiberias 2-0 &nbsp;&nbsp; Flashscore.com",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGlUR3pUNC1rZmRxUUFuekJCRS1UUUFGMFpfV1dHdjFCVUNTRmdDM0IwcC1TN1YwYkdoel9VOFdaU3FZVS1xZFVWblpmVGtvdnpuTzlyWnVXQWQzbEtSeFVjdmlCUTFyZTRFT0NHa0JNWVJGSEVCXzF4RmRULS1tUmV4WERFY0lVSUlQRzFnWmloMWZORF9v?oc=5",
-      "ts": "2026-12-05T08:00:00+00:00"
-    },
-    {
-      "id": "maccabitelavivironitiberias20flashscorecoza",
-      "kind": "match",
-      "level": "early",
-      "label": "Early rumor",
-      "source": "Flashscore.co.za",
-      "translated": false,
-      "time": "Dec 5",
-      "title": "Maccabi Tel Aviv - Ironi Tiberias 2-0 - Flashscore.co.za",
-      "body": "Maccabi Tel Aviv - Ironi Tiberias 2-0 &nbsp;&nbsp; Flashscore.co.za",
-      "why": "Why this label: Single-source signal; treat as unconfirmed until corroborated.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUi1ZRDRQWmRZb1A4OFBfZHdrandoelZwbnZqY3pudVVoRmYyOTVBWU1sMUdodlJTVFo5UTRLQ2gtWHBoYUhMdmpHTTNldWJ4UEFRYUwzNWl0ME1LTl9Na0Qxc2ZGa2lnSU9rd1F0bWg4UkJBWTgzYjlRZk9PbHZ3bW14N2wyRnlUelBxU2YzWFlNMTh6bkRV?oc=5",
-      "ts": "2026-12-05T08:00:00+00:00"
     }
   ]
 }
